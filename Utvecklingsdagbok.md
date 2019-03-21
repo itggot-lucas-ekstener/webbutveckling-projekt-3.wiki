@@ -1,3 +1,6 @@
+### 2019-03-21
+Idag har jag fixat menyn så att den fungerar i mobile där den glider in när man trycker på meny-knappen som också ersätts med ett kryss. Samtidigt blir sidan i bakgrunden också mörkare. Sedan när man trycker på krysset försvinner menyn och förmörkningen. Sedan hann jag inte med så mycket mer. Jag fick lite problem med min javascript för menyn då vissa selektorer inte fungerade som de skulle. Det berodde dock på att jag stavat fel och när någon annan kollade över koden hittade de felet relativt fort. Nästa gång ska jag fixa så det items som ska vara med på sidan faktiskt blir items och inte tomma rutor. Ska även fixa menyn så att den inte bara är ett test längre.
+
 ### 2019-03-14
 
 Idag har jag fixat lite ikoner på sidan och börjat på menyn som ska komma fram när man trycker på menyknappen. Har inte sött på några tekniska problem idag men har jobbat lite oeffektivt. Nästa gång ska jag bara fortsätta bygga på sidan, fixa menyn osv. 
