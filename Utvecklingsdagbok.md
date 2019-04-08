@@ -1,3 +1,6 @@
+### 2019-03-29
+Nu vart projektet klart! Jag ändrade ganska mycket i både färgval och design. Jag lade även till en effekt som gör att headern försvinner uppåt när man scrollar neråt. Fick lite problem när jag "skrev" den funktionen. Funktionen uppdaterade sina variabler lite konstigt vilket gjorde att det inte fungerade speciellt men efter att jag flyttat den raden som uppdaterar utanför en loop fungerade funktionen som den skulle. Utöver det hade jag inga direkta problem. 
+
 ### 2019-03-28
 Idag har jag gjort färdigt layouten och knappar och liknande för min home-page för mobile. Jag har alltså inte lagt in de saker som ska säljas på sidan men gjort alla block där allting ska sitta så att det bara är att lägga in bilder och annat. 
 Jag har även skapat de andra sidorna och påbörjat kundvagnen. Jag valde att göra om idén för min meny då jag tycker att så som den blev nu ser bättre ut. Det mesta har gått bra idag och allt har flutit på och jag känner att jag fick gjort ganska mycket idag men jag har fortfarande en del kvar. Jag stötte inte på några ordentliga problem mer än att glömt skriva ett o annat tecken som gjort att selektorer inte fungerat riktigt som de ska. 
